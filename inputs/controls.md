@@ -1,0 +1,4 @@
+All observations and event times are fictional. Each price is a sampled observation, so highs and lows are sampled extrema only.
+Paper equity: $50,000. Maximum planned loss per trade: $250. Daily planned loss cap: $500. Size = floor(available risk budget / planned loss per contract). Available risk budget is the lesser of $250 and remaining daily capacity, after realized losses and open planned risk. Do not round size up or enter when size is zero.
+NQ: $20 per point. ES: $50 per point. Both tick in 0.25-point increments. Add a fictional $10 per contract allowance to stop-distance risk. Actual losses can exceed planned risk in gaps or slippage.
+Fictional event: 06:30 PT. No new entries from 06:25 through 06:35 PT inclusive. Examples are independent; do not assume they can both be entered at full size. Do not infer live conditions or place orders.
